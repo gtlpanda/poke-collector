@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Update URLs and site name when domain is configured. See client/src/lib/siteConfig.ts -->
+    <title>Pokemon TCG Collection Tracker & Restock Alerts | Pokemon TCG Tracker</title>
+    <meta name="description" content="Track your chase cards, build digital binders, and get real-time restock alerts from 50+ stores." />
+    <link rel="canonical" href="https://example.com" />
+
+    <!-- Performance: preconnect to API and image CDN -->
+    <link rel="dns-prefetch" href="https://images.pokemontcg.io" />
+    <link rel="preconnect" href="https://images.pokemontcg.io" crossorigin />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Pokemon TCG Tracker" />
+    <meta property="og:title" content="Pokemon TCG Collection Tracker & Restock Alerts | Pokemon TCG Tracker" />
+    <meta property="og:description" content="Track your chase cards, build digital binders, and get real-time restock alerts from 50+ stores." />
+    <meta property="og:url" content="https://example.com" />
+    <meta property="og:image" content="https://example.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Pokemon TCG collection tracker and restock alerts" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Pokemon TCG Collection Tracker & Restock Alerts | Pokemon TCG Tracker" />
+    <meta name="twitter:description" content="Track your chase cards, build digital binders, and get real-time restock alerts from 50+ stores." />
+    <meta name="twitter:image" content="https://example.com/og-image.png" />
+    <meta name="twitter:image:alt" content="Pokemon TCG collection tracker and restock alerts" />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Pokemon TCG Tracker",
+      "description": "Track Pokemon TCG chase cards, build digital binders, and get real-time restock alerts across 50+ stores. Free collection tracker with premium alerts.",
+      "url": "https://example.com",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Web",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Premium Alerts",
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "priceValidUntil": "2027-12-31"
+        }
+      ]
+    }
+    </script>
+
+    <!-- Theme -->
+    <meta name="theme-color" content="#1a0a2e" />
+    <meta name="color-scheme" content="dark" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
